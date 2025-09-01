@@ -17,9 +17,11 @@ Syntax highlighted code block
 
 - Bulleted
 - List
+- Kevin Durant
 
 1. Numbered
 2. List
+3. Isaac Brown Jr.
 
 **Bold** and _Italic_ and `Code` text
 
